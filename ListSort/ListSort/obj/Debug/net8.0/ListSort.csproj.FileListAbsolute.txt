@@ -1,0 +1,14 @@
+D:\ASPNET@CDAC\ListSort\ListSort\bin\Debug\net8.0\ListSort.exe
+D:\ASPNET@CDAC\ListSort\ListSort\bin\Debug\net8.0\ListSort.deps.json
+D:\ASPNET@CDAC\ListSort\ListSort\bin\Debug\net8.0\ListSort.runtimeconfig.json
+D:\ASPNET@CDAC\ListSort\ListSort\bin\Debug\net8.0\ListSort.dll
+D:\ASPNET@CDAC\ListSort\ListSort\bin\Debug\net8.0\ListSort.pdb
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.AssemblyInfoInputs.cache
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.AssemblyInfo.cs
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.csproj.CoreCompileInputs.cache
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.dll
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\refint\ListSort.dll
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.pdb
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ListSort.genruntimeconfig.cache
+D:\ASPNET@CDAC\ListSort\ListSort\obj\Debug\net8.0\ref\ListSort.dll

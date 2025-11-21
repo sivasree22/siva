@@ -1,0 +1,14 @@
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\bin\Debug\net8.0\Thread_even_odd.exe
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\bin\Debug\net8.0\Thread_even_odd.deps.json
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\bin\Debug\net8.0\Thread_even_odd.runtimeconfig.json
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\bin\Debug\net8.0\Thread_even_odd.dll
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\bin\Debug\net8.0\Thread_even_odd.pdb
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.AssemblyInfoInputs.cache
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.AssemblyInfo.cs
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.csproj.CoreCompileInputs.cache
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.dll
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\refint\Thread_even_odd.dll
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.pdb
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\Thread_even_odd.genruntimeconfig.cache
+D:\ASPNET@CDAC\Thread_even_odd\Thread_even_odd\obj\Debug\net8.0\ref\Thread_even_odd.dll

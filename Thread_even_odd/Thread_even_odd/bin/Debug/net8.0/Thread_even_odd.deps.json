@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Thread_even_odd/1.0.0": {
+        "runtime": {
+          "Thread_even_odd.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Thread_even_odd/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
